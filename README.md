@@ -1,4 +1,7 @@
-## Hi there 👋
+# 👋 Hi, I'm Abdurrahman Ramdhani
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-arief--fitranto-blue?logo=linkedin)](https://www.linkedin.com/in/abdurrahman-ramdhani/)
+[![Email](https://img.shields.io/badge/email-fitranto.arief%40gmail.com-red?logo=gmail)](mailto:abdurrahmanramdhani@gmail.com)
+[![Location](https://img.shields.io/badge/Based%20in-Bandung-green)](https://maps.google.com/?q=Bandung)
 
 <!--
 **dhani-077/dhani-077** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
