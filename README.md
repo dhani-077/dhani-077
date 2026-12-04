@@ -7,4 +7,4 @@
 
 ## 🧑‍💻 About Me
 
-I’m a System Administrator with 2 years of experience backed with 4 years of experience as Project Administrator, focused on building scalable server systems. I've recently finished AI/ML Engineering bootcamp. Looking opportunity to helping create a AI solution.
+I’m a Project Administrator with 8+ years of experience, focused on managing tower project. I've recently finished AI/ML Engineering bootcamp. Looking opportunity to helping create a AI solution.
